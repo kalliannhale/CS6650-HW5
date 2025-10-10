@@ -40,7 +40,7 @@ MIN_POSITIVE_ID = 1
 MIN_WEIGHT = 0
 
 # Redis connection parameters
-REDIS_MAX_CONNECTIONS = 50  # Pool size for concurrent requests
+REDIS_MAX_CONNECTIONS = 500  # Pool size for concurrent requests
 REDIS_CONNECT_TIMEOUT = 5   # Seconds before connection attempt fails
 REDIS_SOCKET_TIMEOUT = 5    # Seconds for read/write operations
 REDIS_HEALTH_CHECK_INTERVAL = 30  # Seconds between connection health checks
