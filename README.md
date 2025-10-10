@@ -73,6 +73,8 @@ This implementation uses Redis for shared, distributed state.
 
 ## Running Locally
 
+All source code (Dockerfile, etc) can be found in src/ !
+
 # Start both Flask app and Redis
 docker-compose up -d
 
