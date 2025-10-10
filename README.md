@@ -47,30 +47,6 @@ This implementation uses Redis for shared, distributed state.
 - Availability: 99.9%+ with Redis Cluster
 - Data consistency: Strong consistency within Redis
 
-### Infrastructure Components
-┌─────────────┐
-│   AWS ALB   │  ← Health checks, SSL termination
-└──────┬──────┘
-
-│
-├─────────┬─────────┬─────────┐
-▼         ▼         ▼         ▼
-
-┌────────┐ ┌────────┐ ┌────────┐ ┌────────┐
-│ Flask  │ │ Flask  │ │ Flask  │ │ Flask  │
-│   App  │ │   App  │ │   App  │ │   App  │
-└────┬───┘ └────┬───┘ └────┬───┘ └────┬───┘
-
-│         │         │         │
-└─────────┴─────────┴─────────┘
-
-│
-┌─────▼─────┐
-│   Redis   │  ← Shared state layer
-│  Cluster  │
-└───────────┘
-
-
 ## Running Locally
 
 All source code (Dockerfile, etc) can be found in src/ !
